@@ -1,5 +1,5 @@
-import { useEffect, useMemo, useState } from "react";
-import { ArrowUpRight, Menu, X, Search, Code2, Workflow, BrainCircuit, Layers3, ExternalLink, ChevronRight, ShoppingBag, BriefcaseBusiness, Home, MessageCircle } from "lucide-react";
+import { useMemo, useState } from "react";
+import { ArrowUpRight, Menu, X, Search, Code2, Workflow, BrainCircuit, Layers3, ExternalLink, ShoppingBag, MessageCircle } from "lucide-react";
 import servicesData from "../data/services.json";
 import projectsData from "../data/projects.json";
 import productsData from "../data/products.json";
@@ -11,12 +11,11 @@ type Product = { title:string; category:string; description:string; price:string
 const COMEUP = "https://comeup.com/fr/@moussahub";
 
 export default function App() {
-  const [page,setPage] = useState<Page>(() => (location.hash.replace("#/","") as Page) || "home");
+  const page:Page = location.pathname.endsWith("/services.html") ? "services" : location.pathname.endsWith("/projects.html") ? "projects" : location.pathname.endsWith("/products.html") ? "products" : "home";
   const [menuOpen,setMenuOpen] = useState(false);
   const [query,setQuery] = useState("");
   const [category,setCategory] = useState("Toutes");
-  useEffect(()=>{ const onHash=()=>{const p=location.hash.replace("#/","") as Page;setPage(["home","services","projects","products"].includes(p)?p:"home");window.scrollTo(0,0)};window.addEventListener("hashchange",onHash);return()=>window.removeEventListener("hashchange",onHash)},[]);
-  const navigate=(p:Page)=>{location.hash="/"+p;setPage(p);setMenuOpen(false);window.scrollTo(0,0)};
+  const navigate=(p:Page)=>{ window.location.href = p==="home" ? "/" : `/${p}.html`; };
   const services=servicesData as Service[];
   const projects=projectsData as Project[];
   const products=productsData as Product[];
