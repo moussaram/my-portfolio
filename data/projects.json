@@ -1,0 +1,53 @@
+[
+  {
+    "title": "GitHub Trend Digest",
+    "category": "AUTOMATISATION & IA",
+    "description": "Bot de veille automatisée qui détecte les dépôts GitHub tendance, résume les README avec l'IA et diffuse les résultats.",
+    "stack": [
+      "n8n",
+      "GitHub API",
+      "Gemini",
+      "Markdown"
+    ]
+  },
+  {
+    "title": "Multi-Source Content Pipeline",
+    "category": "WORKFLOW AUTOMATION",
+    "description": "Pipeline qui collecte plusieurs sources, traite les contenus en parallèle et automatise leur enrichissement et leur diffusion.",
+    "stack": [
+      "n8n",
+      "API",
+      "Automation"
+    ]
+  },
+  {
+    "title": "Slack HR Assistant Bot",
+    "category": "ASSISTANT IA",
+    "description": "Assistant RH conversationnel dans Slack pour répondre aux questions des employés sur les politiques et procédures internes.",
+    "stack": [
+      "Slack",
+      "IA",
+      "Chatbot"
+    ]
+  },
+  {
+    "title": "Créations graphiques professionnelles",
+    "category": "DESIGN",
+    "description": "Supports de communication visuelle : flyers, affiches et visuels de promotion adaptés aux marques et événements.",
+    "stack": [
+      "Design graphique",
+      "Branding",
+      "Print"
+    ]
+  },
+  {
+    "title": "Technicien Réseau",
+    "category": "COMMUNICATION VISUELLE",
+    "description": "Support promotionnel pour des prestations d'installation réseau Wi-Fi et d'équipements Ubiquiti.",
+    "stack": [
+      "Design",
+      "Réseaux",
+      "Communication"
+    ]
+  }
+]

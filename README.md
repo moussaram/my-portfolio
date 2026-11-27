@@ -1,20 +1,23 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# MOUSSA RAM — Portfolio
 
-# Run and deploy your AI Studio app
+Application React + TypeScript + Vite, reconstruite autour de quatre espaces : Accueil, Nos services, Nos projets et Nos produits.
 
-This contains everything you need to run your app locally.
+## Démarrage
+- Node.js 20+
+- npm install
+- npm run dev
 
-View your app in AI Studio: https://ai.studio/apps/cfb15e34-1a94-4f9d-9252-c1f1fcd111eb
+## Production
+- npm run build
+- npm run preview
 
-## Run Locally
+## Catalogue ComeUp
+Les services sont stockés dans data/services.json. Les boutons renvoient vers les pages de commande ComeUp. Le profil public est https://comeup.com/fr/@moussahub.
+Une synchronisation live nécessite un accès API ou un flux officiel autorisé par ComeUp ; aucune clé privée ni scraping navigateur n'est utilisé.
 
-**Prerequisites:**  Node.js
+## Contenu
+- data/services.json : catalogue des prestations
+- data/projects.json : projets présentés
+- data/products.json : produits en vente (tableau vide au démarrage)
 
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+Le site n'utilise aucune clé API côté navigateur.
