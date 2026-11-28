@@ -17,7 +17,8 @@ export default defineConfig({
         testimonials: page("./testimonials.html"),
         faq: page("./faq.html"),
         blog: page("./blog.html"),
-        contact: page("./contact.html")
+        contact: page("./contact.html"),
+        admin: page("./admin.html")
       }
     }
   }
