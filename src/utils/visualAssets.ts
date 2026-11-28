@@ -3,7 +3,7 @@
  * Pour remplacer une miniature, modifier uniquement l'URL associée au service.
  */
 export const PROFILE_IMAGE =
-  "https://thumbor.comeup.com/vVLmQrF5PIGSY8nZxM4CqNvf0C8%3D/256x256/filters%3Aquality%2890%29/user/0844a5f5-6a1b-495f-b122-10bee6ec7dab.png";
+  "https://thumbor.comeup.com/vVLmQrF5PIGSY8nZxM4CqNvf0C8%3D/28x28/filters%3Aquality%2890%29%3Ano_upscale%28%29/user/0844a5f5-6a1b-495f-b122-10bee6ec7dab.png";
 
 const SERVICE_THUMBNAILS: Record<string, string> = {
   "Automatisation business avec Make, Zapier et n8n": "https://thumbor.comeup.com/5J2ylMAck5bMpe-V6GsKWQInnXg%3D/390x219/filters%3Aformat%28webp%29%3Aquality%2890%29/uploads/media/picture/2026-09-20/f7f4fe30-file-0000000060c881f49599187b8b278924-6aaf9990bd3d0.png",
