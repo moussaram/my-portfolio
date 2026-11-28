@@ -28,3 +28,15 @@
 .service-card-rich{min-height:0}
 .service-card-rich .service-thumbnail+.service-symbol{margin-top:8px}
 @media(max-width:650px){.service-thumbnail{margin-top:14px}.service-card-rich{min-height:0}}
+
+
+/* Fiabilisation des miniatures du catalogue ComeUp */
+.service-thumbnail{position:relative;display:block;aspect-ratio:16/9;min-height:150px;background:#0b1710;border:1px solid #31563d;overflow:hidden}
+.service-thumbnail img{position:absolute;inset:0;width:100%;height:100%;display:block;object-fit:cover;opacity:1}
+.thumbnail-fallback{position:absolute;inset:0;display:none;align-items:center;justify-content:center;flex-direction:column;gap:8px;text-align:center;color:var(--green);font:10px "DM Mono";letter-spacing:1.5px;background:radial-gradient(circle,#173a25,#08100b 75%)}
+.thumbnail-fallback small{color:#a7b6ab;font-size:9px}
+.service-thumbnail.image-failed img{display:none}
+.service-thumbnail.image-failed .thumbnail-fallback{display:flex}
+.service-card-rich .service-thumbnail{margin:18px 0 14px}
+.service-card-rich .service-thumbnail+.service-symbol{margin-top:8px}
+@media(max-width:650px){.service-thumbnail{min-height:130px}.service-card-rich .service-thumbnail{margin:14px 0 12px}}
