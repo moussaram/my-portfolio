@@ -134,3 +134,13 @@
 .contact-details b{font-size:15px}.contact-details p{margin:6px 0 0;color:var(--muted);font-size:13px;line-height:1.6}
 @media(max-width:800px){.about-layout,.contact-layout{grid-template-columns:1fr}.blog-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:560px){.blog-grid{grid-template-columns:1fr}.page-cta{align-items:flex-start;flex-direction:column}.faq-list details{padding:0 15px}.faq-list summary{font-size:14px}}
+
+
+.admin-locked{min-height:65vh;display:grid;place-items:center}
+.admin-lock-card{width:min(100%,680px);padding:clamp(25px,5vw,52px);border:1px solid #31563d;border-radius:18px;background:radial-gradient(ellipse at 50% 0%,#15321e,#09110c 65%);text-align:center;box-shadow:0 25px 80px #0008}
+.admin-lock-icon{display:grid;place-items:center;width:66px;height:66px;margin:25px auto 15px;border:1px solid #48ff9170;border-radius:50%;color:var(--green);font-size:35px;box-shadow:0 0 35px #48ff9120}
+.admin-lock-card h1{font-size:clamp(30px,5vw,48px);margin:10px 0 15px}
+.admin-lock-card h1 em{color:var(--green);font-style:normal}
+.admin-lock-card p{color:var(--muted);line-height:1.8;max-width:540px;margin:0 auto 22px}
+.admin-status{display:inline-block;margin:5px 0 25px;padding:9px 12px;border:1px solid #8c7137;border-radius:30px;color:#e7c77c;font:10px "DM Mono";letter-spacing:1px}
+.admin-lock-card .text-link{display:flex;justify-content:center}
