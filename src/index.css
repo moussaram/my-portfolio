@@ -17,3 +17,14 @@
 
 
 .product-card-live{padding:0 0 22px;overflow:hidden}.product-card-live>.category-label,.product-card-live>h3,.product-card-live>p,.product-card-live>.product-bottom{margin-left:22px;margin-right:22px}.product-card-live>h3{margin-top:17px}.product-card-live>p{min-height:48px}.product-card-live>img,.product-placeholder{width:100%;height:190px;object-fit:cover;margin:0 0 20px;border-bottom:1px solid var(--line)}.product-placeholder{display:flex;align-items:center;justify-content:center;flex-direction:column;gap:12px;color:var(--green);background:radial-gradient(circle,#173a25,#08100b 72%)}.product-placeholder span{font:9px "DM Mono";letter-spacing:2px;color:#819987}
+
+
+/* Identité visuelle issue du profil ComeUp */
+.brand-photo{overflow:hidden;border-radius:50%;padding:2px;background:var(--green);box-shadow:0 0 18px #48ff9140}
+.brand-photo img{display:block;width:100%;height:100%;border-radius:50%;object-fit:cover}
+.service-thumbnail{width:100%;aspect-ratio:16/9;margin:17px 0 14px;overflow:hidden;border:1px solid #31563d;background:#09110c}
+.service-thumbnail img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .35s ease}
+.service-card-rich:hover .service-thumbnail img{transform:scale(1.045)}
+.service-card-rich{min-height:0}
+.service-card-rich .service-thumbnail+.service-symbol{margin-top:8px}
+@media(max-width:650px){.service-thumbnail{margin-top:14px}.service-card-rich{min-height:0}}
